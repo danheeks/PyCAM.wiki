@@ -5,6 +5,3 @@ I might end up calling it "HeeksCNC 2"
 
 I want it to be able to run on a Raspberry Pi. I am using a Raspberry Pi 4.\
 It will also be able to run on Windows.
-
-Welcome to the PyCAM wiki!\
-[Raspberry Pi build](Raspberry-Pi-build)
