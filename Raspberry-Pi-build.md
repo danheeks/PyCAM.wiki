@@ -1,3 +1,4 @@
+![PyCAM rpi](https://user-images.githubusercontent.com/901376/82529777-a4dff700-9b33-11ea-9a34-a2799123e0e9.png)
 ## To build PyCAM ##
 First build PyCAD https://github.com/danheeks/PyCAD/blob/master/README.md
 ### Fetch sources ###
